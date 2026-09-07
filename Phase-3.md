@@ -10,6 +10,6 @@ Now that the groups are created, I can now create my first set of users. The use
 <img width="492" height="430" alt="User John Smith" src="https://github.com/user-attachments/assets/e0192c00-6942-40ec-a508-5494fe680092" />
 <img width="512" height="428" alt="User Alexa Rivera" src="https://github.com/user-attachments/assets/bd7cbb46-3c45-451d-a316-e230d436099d" />
 
-
+Next Phase > [Phase 4](Phase-4.md)
 
 
