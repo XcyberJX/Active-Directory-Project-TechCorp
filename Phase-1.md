@@ -3,9 +3,10 @@ To begin I install Oracle Virtualbox, which will be the hypervisor used to creat
 
 <img width="440" height="175" alt="2 virtual machines" src="https://github.com/user-attachments/assets/f8ef7277-d3e4-448c-a974-7289b2a20895" />
 
-The screenshots below provide setup details for each designated category. The setup for each virtual machine you create is crucial because it allows you to be flexible without risk.
+The screenshots below provide setup details. The setup for each virtual machine you create is crucial because it allows you to be flexible without risk.
  # TechCorp DC Setup:
 <img width="920" height="982" alt="Domain Controller Setup" src="https://github.com/user-attachments/assets/f7d14ffa-0154-4a51-8812-ce022e3900db" />
+
 When you reach the startup be sure to login in as the administrator to ensure full access. Then, you will need to set a static IP address. (In this case 192.168.1.10) This will make the DC easy to reach and keep connectivity consistent. After that you will need to change the Domain Name to "TechCorp.local". Finally, you will now promote the server to a Domain Controller.
 
 * <img width="255" height="125" alt="Domain Names Changed" src="https://github.com/user-attachments/assets/eb449a53-e026-4b28-b4e5-ad83cfa26fae" /> 
