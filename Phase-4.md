@@ -9,19 +9,18 @@ Delegation of control is one of the most important tasks in AD. This allows you 
 
 To navigate to the delegation of control option you first need to right click the HR OU and select the "delegation of control" option. A setup wizard will show up, click next, now you are given the option to select users or groups. 
 
-
-| Image 1 | Image 2| 
-|---------|---------|
-|  | ![Alt text](img/image2.png) |
+- <img width="633" height="714" alt="Screenshot of Delegation Controll" src="https://github.com/user-attachments/assets/c6169114-036f-4940-9254-de98e6c8d92b" />
+-  <img width="540" height="407" alt="Seletc users or groups for delegation of control" src="https://github.com/user-attachments/assets/173615b8-7d16-4e46-b401-e29f27991893" />
 
 
+ For this task I've selected all of the employees grouped within the IT department then clicked next. You are now shown all of the common task you could give alongside a choice to customize your own. Remember these are tasks that give the user/group permission to make certain changes within ADUC. I gave the group permissions to reset passwords and force password changes. Clicking next shows the final setup details then click finish.
+ 
+- <img width="515" height="387" alt="IT group gets delagated control" src="https://github.com/user-attachments/assets/bdf8cfcb-a051-427a-92e3-9d7467fbcc1b" />
+- <img width="642" height="508" alt="Giving them the password reset permissions" src="https://github.com/user-attachments/assets/915e0258-9ac7-41e3-92a5-d9dfdd4d0edf" />
+- <img width="506" height="397" alt="Complete delagation control for IT group" src="https://github.com/user-attachments/assets/5e7bc15d-0a8a-4401-9154-69b6dfa84346" />
 
+ Now anyone within the IT group have permission to both reset passwords and force password changes ONLY for users in the HR department. To verify of these changes, I would need to login as any of the users grouped in the IT department.  
 
-
-
-
-For this task I've selected all of the employees grouped within the IT department then clicked next. You are now shown all of the common task you could give alongside a choice to customize your own. Remember these are tasks that give the user/group permission to make certain changes within ADUC. For this task I gave the group permissions to reset passwords and force password changes. Clicking next shows the final setup details then click finish. Now anyone within the IT group have permission to both reset passwords and force password changes ONLY for users in the HR department.
-
-
+## User Templates
 
 
